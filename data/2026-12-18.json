@@ -1,8 +1,9 @@
 {
-  "collected_at_kst": "2026-12-18 09:29",
+  "collected_at_kst": "2026-12-18 09:44",
   "query_date": "20261218",
   "kis": {
     "market_funds": {
+      "unit": "억원 (crdt_loan_rmnd=신용융자잔고, uncl_amt=미수금, cust_dpmn_amt=고객예탁금)",
       "summary_recent": [
         {
           "bsop_date": "20261216",
@@ -98,17 +99,19 @@
           "mmf_amt": "2756834",
           "secu_lend_amt": "245646"
         }
-      ]
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
     },
     "investor_kospi": {
+      "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
       "summary_recent": [
         {
           "stck_bsop_date": "20261218",
-          "bstp_nmix_prpr": "5162.01",
-          "bstp_nmix_prdy_ctrt": "0.16",
-          "frgn_ntby_tr_pbmn": "-130313",
-          "prsn_ntby_tr_pbmn": "231872",
-          "orgn_ntby_tr_pbmn": "-113811"
+          "bstp_nmix_prpr": "5187.14",
+          "bstp_nmix_prdy_ctrt": "0.65",
+          "frgn_ntby_tr_pbmn": "-183840",
+          "prsn_ntby_tr_pbmn": "199393",
+          "orgn_ntby_tr_pbmn": "-30017"
         },
         {
           "stck_bsop_date": "20261217",
@@ -146,44 +149,44 @@
       "raw_first_rows": [
         {
           "stck_bsop_date": "20261218",
-          "bstp_nmix_prpr": "5162.01",
-          "bstp_nmix_prdy_vrss": "8.35",
+          "bstp_nmix_prpr": "5187.14",
+          "bstp_nmix_prdy_vrss": "33.48",
           "prdy_vrss_sign": "2",
-          "bstp_nmix_prdy_ctrt": "0.16",
+          "bstp_nmix_prdy_ctrt": "0.65",
           "bstp_nmix_oprc": "5145.57",
-          "bstp_nmix_hgpr": "5176.94",
+          "bstp_nmix_hgpr": "5187.14",
           "bstp_nmix_lwpr": "5125.33",
           "stck_prdy_clpr": "5153.66",
-          "frgn_ntby_qty": "649",
-          "frgn_reg_ntby_qty": "655",
-          "frgn_nreg_ntby_qty": "-7",
-          "prsn_ntby_qty": "-435",
-          "orgn_ntby_qty": "-374",
-          "scrt_ntby_qty": "39",
-          "ivtr_ntby_qty": "38",
-          "pe_fund_ntby_vol": "81",
-          "bank_ntby_qty": "0",
-          "insu_ntby_qty": "15",
-          "mrbn_ntby_qty": "19",
-          "fund_ntby_qty": "-566",
-          "etc_ntby_qty": "161",
+          "frgn_ntby_qty": "802",
+          "frgn_reg_ntby_qty": "811",
+          "frgn_nreg_ntby_qty": "-10",
+          "prsn_ntby_qty": "-1109",
+          "orgn_ntby_qty": "39",
+          "scrt_ntby_qty": "188",
+          "ivtr_ntby_qty": "39",
+          "pe_fund_ntby_vol": "186",
+          "bank_ntby_qty": "1",
+          "insu_ntby_qty": "17",
+          "mrbn_ntby_qty": "25",
+          "fund_ntby_qty": "-417",
+          "etc_ntby_qty": "268",
           "etc_orgt_ntby_vol": "0",
-          "etc_corp_ntby_vol": "161",
-          "frgn_ntby_tr_pbmn": "-130313",
-          "frgn_reg_ntby_pbmn": "-130627",
-          "frgn_nreg_ntby_pbmn": "314",
-          "prsn_ntby_tr_pbmn": "231872",
-          "orgn_ntby_tr_pbmn": "-113811",
-          "scrt_ntby_tr_pbmn": "-20211",
-          "ivtr_ntby_tr_pbmn": "11461",
-          "pe_fund_ntby_tr_pbmn": "803",
-          "bank_ntby_tr_pbmn": "61",
-          "insu_ntby_tr_pbmn": "2034",
-          "mrbn_ntby_tr_pbmn": "1152",
-          "fund_ntby_tr_pbmn": "-109111",
-          "etc_ntby_tr_pbmn": "12252",
+          "etc_corp_ntby_vol": "268",
+          "frgn_ntby_tr_pbmn": "-183840",
+          "frgn_reg_ntby_pbmn": "-184635",
+          "frgn_nreg_ntby_pbmn": "795",
+          "prsn_ntby_tr_pbmn": "199393",
+          "orgn_ntby_tr_pbmn": "-30017",
+          "scrt_ntby_tr_pbmn": "-3035",
+          "ivtr_ntby_tr_pbmn": "14794",
+          "pe_fund_ntby_tr_pbmn": "5363",
+          "bank_ntby_tr_pbmn": "124",
+          "insu_ntby_tr_pbmn": "3004",
+          "mrbn_ntby_tr_pbmn": "1701",
+          "fund_ntby_tr_pbmn": "-51966",
+          "etc_ntby_tr_pbmn": "14464",
           "etc_orgt_ntby_tr_pbmn": "0",
-          "etc_corp_ntby_tr_pbmn": "12252"
+          "etc_corp_ntby_tr_pbmn": "14464"
         },
         {
           "stck_bsop_date": "20261217",
@@ -226,17 +229,19 @@
           "etc_orgt_ntby_tr_pbmn": "0",
           "etc_corp_ntby_tr_pbmn": "29796"
         }
-      ]
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
     },
     "investor_kosdaq": {
+      "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
       "summary_recent": [
         {
           "stck_bsop_date": "20261218",
-          "bstp_nmix_prpr": "749.76",
-          "bstp_nmix_prdy_ctrt": "0.85",
-          "frgn_ntby_tr_pbmn": "16608",
-          "prsn_ntby_tr_pbmn": "11951",
-          "orgn_ntby_tr_pbmn": "-3459"
+          "bstp_nmix_prpr": "755.75",
+          "bstp_nmix_prdy_ctrt": "1.65",
+          "frgn_ntby_tr_pbmn": "32733",
+          "prsn_ntby_tr_pbmn": "-16192",
+          "orgn_ntby_tr_pbmn": "11299"
         },
         {
           "stck_bsop_date": "20261217",
@@ -274,44 +279,44 @@
       "raw_first_rows": [
         {
           "stck_bsop_date": "20261218",
-          "bstp_nmix_prpr": "749.76",
-          "bstp_nmix_prdy_vrss": "6.30",
+          "bstp_nmix_prpr": "755.75",
+          "bstp_nmix_prdy_vrss": "12.29",
           "prdy_vrss_sign": "2",
-          "bstp_nmix_prdy_ctrt": "0.85",
+          "bstp_nmix_prdy_ctrt": "1.65",
           "bstp_nmix_oprc": "747.56",
-          "bstp_nmix_hgpr": "753.15",
+          "bstp_nmix_hgpr": "755.75",
           "bstp_nmix_lwpr": "742.03",
           "stck_prdy_clpr": "743.46",
-          "frgn_ntby_qty": "2910",
-          "frgn_reg_ntby_qty": "2946",
-          "frgn_nreg_ntby_qty": "-36",
-          "prsn_ntby_qty": "-1307",
-          "orgn_ntby_qty": "-348",
-          "scrt_ntby_qty": "-321",
-          "ivtr_ntby_qty": "64",
-          "pe_fund_ntby_vol": "53",
-          "bank_ntby_qty": "-10",
-          "insu_ntby_qty": "8",
-          "mrbn_ntby_qty": "-160",
-          "fund_ntby_qty": "18",
-          "etc_ntby_qty": "-1255",
+          "frgn_ntby_qty": "4173",
+          "frgn_reg_ntby_qty": "4222",
+          "frgn_nreg_ntby_qty": "-48",
+          "prsn_ntby_qty": "-2953",
+          "orgn_ntby_qty": "223",
+          "scrt_ntby_qty": "102",
+          "ivtr_ntby_qty": "149",
+          "pe_fund_ntby_vol": "89",
+          "bank_ntby_qty": "-14",
+          "insu_ntby_qty": "17",
+          "mrbn_ntby_qty": "-169",
+          "fund_ntby_qty": "49",
+          "etc_ntby_qty": "-1443",
           "etc_orgt_ntby_vol": "0",
-          "etc_corp_ntby_vol": "-1255",
-          "frgn_ntby_tr_pbmn": "16608",
-          "frgn_reg_ntby_pbmn": "17442",
-          "frgn_nreg_ntby_pbmn": "-834",
-          "prsn_ntby_tr_pbmn": "11951",
-          "orgn_ntby_tr_pbmn": "-3459",
-          "scrt_ntby_tr_pbmn": "-12168",
-          "ivtr_ntby_tr_pbmn": "5320",
-          "pe_fund_ntby_tr_pbmn": "6776",
-          "bank_ntby_tr_pbmn": "-229",
-          "insu_ntby_tr_pbmn": "347",
-          "mrbn_ntby_tr_pbmn": "-2666",
-          "fund_ntby_tr_pbmn": "-839",
-          "etc_ntby_tr_pbmn": "-25100",
+          "etc_corp_ntby_vol": "-1443",
+          "frgn_ntby_tr_pbmn": "32733",
+          "frgn_reg_ntby_pbmn": "33515",
+          "frgn_nreg_ntby_pbmn": "-782",
+          "prsn_ntby_tr_pbmn": "-16192",
+          "orgn_ntby_tr_pbmn": "11299",
+          "scrt_ntby_tr_pbmn": "-3515",
+          "ivtr_ntby_tr_pbmn": "7770",
+          "pe_fund_ntby_tr_pbmn": "6978",
+          "bank_ntby_tr_pbmn": "-318",
+          "insu_ntby_tr_pbmn": "619",
+          "mrbn_ntby_tr_pbmn": "-2790",
+          "fund_ntby_tr_pbmn": "2554",
+          "etc_ntby_tr_pbmn": "-27840",
           "etc_orgt_ntby_tr_pbmn": "0",
-          "etc_corp_ntby_tr_pbmn": "-25100"
+          "etc_corp_ntby_tr_pbmn": "-27840"
         },
         {
           "stck_bsop_date": "20261217",
@@ -354,7 +359,231 @@
           "etc_orgt_ntby_tr_pbmn": "0",
           "etc_corp_ntby_tr_pbmn": "-12823"
         }
-      ]
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    },
+    "overseas_vix": {
+      "code": "N/VIX",
+      "summary_recent": [
+        {
+          "stck_bsop_date": "20261217",
+          "ovrs_nmix_prpr": "20.38",
+          "ovrs_nmix_oprc": "22.76",
+          "ovrs_nmix_hgpr": "22.76",
+          "ovrs_nmix_lwpr": "20.05"
+        },
+        {
+          "stck_bsop_date": "20261216",
+          "ovrs_nmix_prpr": "23.77",
+          "ovrs_nmix_oprc": "24.42",
+          "ovrs_nmix_hgpr": "25.36",
+          "ovrs_nmix_lwpr": "23.23"
+        },
+        {
+          "stck_bsop_date": "20261215",
+          "ovrs_nmix_prpr": "25.40",
+          "ovrs_nmix_oprc": "23.74",
+          "ovrs_nmix_hgpr": "25.57",
+          "ovrs_nmix_lwpr": "22.82"
+        },
+        {
+          "stck_bsop_date": "20261214",
+          "ovrs_nmix_prpr": "24.61",
+          "ovrs_nmix_oprc": "22.55",
+          "ovrs_nmix_hgpr": "25.30",
+          "ovrs_nmix_lwpr": "21.97"
+        },
+        {
+          "stck_bsop_date": "20261211",
+          "ovrs_nmix_prpr": "23.25",
+          "ovrs_nmix_oprc": "27.37",
+          "ovrs_nmix_hgpr": "27.95",
+          "ovrs_nmix_lwpr": "22.68"
+        }
+      ],
+      "output1": [
+        {
+          "ovrs_nmix_prdy_vrss": "-3.39",
+          "prdy_vrss_sign": "5",
+          "prdy_ctrt": "-14.26",
+          "ovrs_nmix_prdy_clpr": "23.77",
+          "acml_vol": "0",
+          "hts_kor_isnm": "VIX 지수",
+          "ovrs_nmix_prpr": "20.38",
+          "stck_shrn_iscd": "VIX",
+          "ovrs_prod_oprc": "22.76",
+          "ovrs_prod_hgpr": "22.76",
+          "ovrs_prod_lwpr": "20.05"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    },
+    "overseas_us10y": {
+      "code": "I/Y0202",
+      "summary_recent": [
+        {
+          "stck_bsop_date": "20261217",
+          "ovrs_nmix_prpr": "4.9900",
+          "ovrs_nmix_oprc": "4.9900",
+          "ovrs_nmix_hgpr": "4.9900",
+          "ovrs_nmix_lwpr": "4.9900"
+        },
+        {
+          "stck_bsop_date": "20261216",
+          "ovrs_nmix_prpr": "4.9000",
+          "ovrs_nmix_oprc": "4.9000",
+          "ovrs_nmix_hgpr": "4.9000",
+          "ovrs_nmix_lwpr": "4.9000"
+        },
+        {
+          "stck_bsop_date": "20261215",
+          "ovrs_nmix_prpr": "4.8400",
+          "ovrs_nmix_oprc": "4.8400",
+          "ovrs_nmix_hgpr": "4.8400",
+          "ovrs_nmix_lwpr": "4.8400"
+        },
+        {
+          "stck_bsop_date": "20261214",
+          "ovrs_nmix_prpr": "4.8600",
+          "ovrs_nmix_oprc": "4.8600",
+          "ovrs_nmix_hgpr": "4.8600",
+          "ovrs_nmix_lwpr": "4.8600"
+        },
+        {
+          "stck_bsop_date": "20261211",
+          "ovrs_nmix_prpr": "4.8800",
+          "ovrs_nmix_oprc": "4.8800",
+          "ovrs_nmix_hgpr": "4.8800",
+          "ovrs_nmix_lwpr": "4.8800"
+        }
+      ],
+      "output1": [
+        {
+          "ovrs_nmix_prdy_vrss": "0.0900",
+          "prdy_vrss_sign": "2",
+          "prdy_ctrt": "1.84",
+          "ovrs_nmix_prdy_clpr": "4.9000",
+          "hts_kor_isnm": "미국 10년T-NOTE 수익률",
+          "ovrs_nmix_prpr": "4.9900",
+          "stck_shrn_iscd": "Y0202",
+          "ovrs_prod_oprc": "4.9900",
+          "ovrs_prod_hgpr": "4.9900",
+          "ovrs_prod_lwpr": "4.9900"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    },
+    "overseas_usdkrw_kmb": {
+      "code": "X/FX@KRW",
+      "summary_recent": [
+        {
+          "stck_bsop_date": "20261218",
+          "ovrs_nmix_prpr": "1338.9000",
+          "ovrs_nmix_oprc": "1342.5000",
+          "ovrs_nmix_hgpr": "1342.5000",
+          "ovrs_nmix_lwpr": "1335.6000"
+        },
+        {
+          "stck_bsop_date": "20261217",
+          "ovrs_nmix_prpr": "1342.0000",
+          "ovrs_nmix_oprc": "1357.0000",
+          "ovrs_nmix_hgpr": "1357.0000",
+          "ovrs_nmix_lwpr": "1342.0000"
+        },
+        {
+          "stck_bsop_date": "20261216",
+          "ovrs_nmix_prpr": "1355.0000",
+          "ovrs_nmix_oprc": "1339.9000",
+          "ovrs_nmix_hgpr": "1360.0000",
+          "ovrs_nmix_lwpr": "1339.9000"
+        },
+        {
+          "stck_bsop_date": "20261215",
+          "ovrs_nmix_prpr": "1339.1000",
+          "ovrs_nmix_oprc": "1324.9000",
+          "ovrs_nmix_hgpr": "1345.0000",
+          "ovrs_nmix_lwpr": "1323.3000"
+        },
+        {
+          "stck_bsop_date": "20261214",
+          "ovrs_nmix_prpr": "1324.7000",
+          "ovrs_nmix_oprc": "1328.5000",
+          "ovrs_nmix_hgpr": "1328.5000",
+          "ovrs_nmix_lwpr": "1318.5000"
+        }
+      ],
+      "output1": [
+        {
+          "ovrs_nmix_prdy_vrss": "-3.1000",
+          "prdy_vrss_sign": "5",
+          "prdy_ctrt": "-0.23",
+          "ovrs_nmix_prdy_clpr": "1342.0000",
+          "acml_vol": "0",
+          "hts_kor_isnm": "원/달러(KMB)",
+          "ovrs_nmix_prpr": "1338.9000",
+          "stck_shrn_iscd": "FX@KRW",
+          "ovrs_prod_oprc": "1342.5000",
+          "ovrs_prod_hgpr": "1342.5000",
+          "ovrs_prod_lwpr": "1335.6000"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    },
+    "overseas_usdkrw": {
+      "code": "X/FX@KRWKFTC",
+      "summary_recent": [
+        {
+          "stck_bsop_date": "20261218",
+          "ovrs_nmix_prpr": "1338.9000",
+          "ovrs_nmix_oprc": "1342.5000",
+          "ovrs_nmix_hgpr": "1342.5000",
+          "ovrs_nmix_lwpr": "1335.6000"
+        },
+        {
+          "stck_bsop_date": "20261217",
+          "ovrs_nmix_prpr": "1342.0000",
+          "ovrs_nmix_oprc": "1357.0000",
+          "ovrs_nmix_hgpr": "1357.0000",
+          "ovrs_nmix_lwpr": "1342.0000"
+        },
+        {
+          "stck_bsop_date": "20261216",
+          "ovrs_nmix_prpr": "1355.0000",
+          "ovrs_nmix_oprc": "1339.9000",
+          "ovrs_nmix_hgpr": "1360.0000",
+          "ovrs_nmix_lwpr": "1339.9000"
+        },
+        {
+          "stck_bsop_date": "20261215",
+          "ovrs_nmix_prpr": "1339.1000",
+          "ovrs_nmix_oprc": "1324.9000",
+          "ovrs_nmix_hgpr": "1345.0000",
+          "ovrs_nmix_lwpr": "1323.3000"
+        },
+        {
+          "stck_bsop_date": "20261214",
+          "ovrs_nmix_prpr": "1324.7000",
+          "ovrs_nmix_oprc": "1328.5000",
+          "ovrs_nmix_hgpr": "1328.5000",
+          "ovrs_nmix_lwpr": "1318.5000"
+        }
+      ],
+      "output1": [
+        {
+          "ovrs_nmix_prdy_vrss": "-3.1000",
+          "prdy_vrss_sign": "5",
+          "prdy_ctrt": "-0.23",
+          "ovrs_nmix_prdy_clpr": "1342.0000",
+          "acml_vol": "0",
+          "hts_kor_isnm": "원/달러",
+          "ovrs_nmix_prpr": "1338.9000",
+          "stck_shrn_iscd": "FX@KRWKFTC",
+          "ovrs_prod_oprc": "1342.5000",
+          "ovrs_prod_hgpr": "1342.5000",
+          "ovrs_prod_lwpr": "1335.6000"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
     },
     "overseas_code_candidates": [
       "PSPXLTBUP  S&P 500 Low Volatility Target Beta IndeS&P500 Low Volatility Target Beta Index ",
@@ -387,53 +616,56 @@
     ]
   },
   "fred": {
-    "DGS10": [
-      {
-        "date": "2026-12-16",
-        "value": "4.90"
-      },
-      {
-        "date": "2026-12-15",
-        "value": "4.84"
-      },
-      {
-        "date": "2026-12-14",
-        "value": "4.86"
-      },
-      {
-        "date": "2026-12-11",
-        "value": "4.88"
-      },
-      {
-        "date": "2026-12-10",
-        "value": "4.93"
-      }
-    ],
-    "VIXCLS": [
-      {
-        "date": "2026-12-16",
-        "value": "23.77"
-      },
-      {
-        "date": "2026-12-15",
-        "value": "25.40"
-      },
-      {
-        "date": "2026-12-14",
-        "value": "24.61"
-      },
-      {
-        "date": "2026-12-11",
-        "value": "23.25"
-      },
-      {
-        "date": "2026-12-10",
-        "value": "26.23"
-      }
-    ]
+    "DGS10": {
+      "recent": [
+        {
+          "date": "2026-12-16",
+          "value": "4.90"
+        },
+        {
+          "date": "2026-12-15",
+          "value": "4.84"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "4.86"
+        },
+        {
+          "date": "2026-12-11",
+          "value": "4.88"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "4.93"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    },
+    "VIXCLS": {
+      "recent": [
+        {
+          "date": "2026-12-16",
+          "value": "23.77"
+        },
+        {
+          "date": "2026-12-15",
+          "value": "25.40"
+        },
+        {
+          "date": "2026-12-14",
+          "value": "24.61"
+        },
+        {
+          "date": "2026-12-11",
+          "value": "23.25"
+        },
+        {
+          "date": "2026-12-10",
+          "value": "26.23"
+        }
+      ],
+      "collected_at_kst": "2026-12-18 09:44"
+    }
   },
-  "errors": [
-    "kis.stock_samsung: RuntimeError: HTTP 200 rt_cd=2 msg=TIME LIMIT 00:00 ~ 15:40",
-    "kis.stock_skhynix: RuntimeError: HTTP 200 rt_cd=2 msg=TIME LIMIT 00:00 ~ 15:40"
-  ]
+  "errors": []
 }
