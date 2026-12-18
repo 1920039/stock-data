@@ -1,6 +1,6 @@
 {
-  "collected_at_kst": "2026-12-18 09:44",
-  "query_date": "20261218",
+  "collected_at_kst": "2026-12-19 00:46",
+  "query_date": "20261219",
   "kis": {
     "market_funds": {
       "unit": "억원 (crdt_loan_rmnd=신용융자잔고, uncl_amt=미수금, cust_dpmn_amt=고객예탁금)",
@@ -100,7 +100,8 @@
           "secu_lend_amt": "245646"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "investor_kospi": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -230,7 +231,8 @@
           "etc_corp_ntby_tr_pbmn": "29796"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "investor_kosdaq": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -360,7 +362,8 @@
           "etc_corp_ntby_tr_pbmn": "-12823"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "overseas_vix": {
       "code": "N/VIX",
@@ -416,7 +419,8 @@
           "ovrs_prod_lwpr": "20.05"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "overseas_us10y": {
       "code": "I/Y0202",
@@ -471,7 +475,8 @@
           "ovrs_prod_lwpr": "4.9900"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw_kmb": {
       "code": "X/FX@KRW",
@@ -527,7 +532,8 @@
           "ovrs_prod_lwpr": "1335.6000"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw": {
       "code": "X/FX@KRWKFTC",
@@ -583,7 +589,8 @@
           "ovrs_prod_lwpr": "1335.6000"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-18 09:44",
+      "carried_over_from_previous_run": true
     },
     "overseas_code_candidates": [
       "PSPXLTBUP  S&P 500 Low Volatility Target Beta IndeS&P500 Low Volatility Target Beta Index ",
@@ -639,10 +646,14 @@
           "value": "4.93"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-19 00:47"
     },
     "VIXCLS": {
       "recent": [
+        {
+          "date": "2026-12-17",
+          "value": "20.38"
+        },
         {
           "date": "2026-12-16",
           "value": "23.77"
@@ -658,14 +669,12 @@
         {
           "date": "2026-12-11",
           "value": "23.25"
-        },
-        {
-          "date": "2026-12-10",
-          "value": "26.23"
         }
       ],
-      "collected_at_kst": "2026-12-18 09:44"
+      "collected_at_kst": "2026-12-19 00:47"
     }
   },
-  "errors": []
+  "errors": [
+    "kis.token: ConnectTimeout: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7fa844bed820>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout="
+  ]
 }
