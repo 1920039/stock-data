@@ -2,12 +2,19 @@ name: daily-market-data
 
 on:
   schedule:
-    # 한국시간 월~금 06:47 (UTC 일~목 21:47). GitHub 예약 실행은 수십 분 늦어질 수 있어 여유를 둠
+    # 아침: 한국시간 월~금 06:47 (UTC 일~목 21:47) — 미국 마감·FRED·전일 수급
     - cron: "47 21 * * 0-4"
+    # 저녁: 한국시간 월~금 18:13 (UTC 월~금 09:13) — 당일 확정 수급, 종목별 외국인 매매
+    #       (한투 종목별 투자자 API는 00:00~15:40 호출 불가)
+    - cron: "13 9 * * 1-5"
   workflow_dispatch: {}   # Actions 탭에서 수동 실행용
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-market-data
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -33,5 +40,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git diff --cached --quiet && exit 0
+          git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
           git push
