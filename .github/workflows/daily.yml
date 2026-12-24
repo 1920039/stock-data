@@ -1,13 +1,14 @@
 name: daily-market-data
 
+# 국내 확정치는 장 마감 뒤에만 나오므로 저녁~밤에만 실행합니다.
+# GitHub 예약 실행은 몇 시간씩 늦거나 빠질 수 있어, 같은 작업을 세 번 걸어 둡니다.
+# 어느 실행이 언제 돌든 결과는 같고(데이터 날짜로 신선도 판정), 하나만 07:50 전에 끝나면 됩니다.
 on:
   schedule:
-    # 아침: 한국시간 월~금 06:47 (UTC 일~목 21:47) — 미국 마감·FRED·전일 수급
-    - cron: "47 21 * * 0-4"
-    # 저녁: 한국시간 월~금 18:13 (UTC 월~금 09:13) — 당일 확정 수급, 종목별 외국인 매매
-    #       (한투 종목별 투자자 API는 00:00~15:40 호출 불가)
-    - cron: "13 9 * * 1-5"
-  workflow_dispatch: {}   # Actions 탭에서 수동 실행용
+    - cron: "23 9 * * 1-5"    # 한국시간 월~금 18:23
+    - cron: "23 12 * * 1-5"   # 한국시간 월~금 21:23
+    - cron: "23 15 * * 1-5"   # 한국시간 화~토 00:23
+  workflow_dispatch: {}       # Actions 탭에서 수동 실행용
 
 permissions:
   contents: write
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -42,5 +43,5 @@ jobs:
           git add data/
           git diff --cached --quiet && exit 0
           git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
-          git pull --rebase
+          git pull --rebase -X theirs
           git push
