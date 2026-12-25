@@ -1,5 +1,5 @@
 {
-  "collected_at_kst": "2026-12-26 01:40",
+  "collected_at_kst": "2026-12-26 03:50",
   "query_date": "20261226",
   "kis": {
     "market_funds": {
@@ -100,7 +100,7 @@
           "secu_lend_amt": "247807"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:50"
     },
     "investor_kospi": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -230,7 +230,7 @@
           "etc_corp_ntby_tr_pbmn": "27616"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:50"
     },
     "investor_kosdaq": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -360,7 +360,7 @@
           "etc_corp_ntby_tr_pbmn": "16680"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:50"
     },
     "overseas_vix": {
       "code": "N/VIX",
@@ -416,7 +416,7 @@
           "ovrs_prod_lwpr": "14.69"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     },
     "overseas_us10y": {
       "code": "I/Y0202",
@@ -471,7 +471,7 @@
           "ovrs_prod_lwpr": "5.0400"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     },
     "overseas_usdkrw_kmb": {
       "code": "X/FX@KRW",
@@ -527,7 +527,7 @@
           "ovrs_prod_lwpr": "1337.0000"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     },
     "overseas_usdkrw": {
       "code": "X/FX@KRWKFTC",
@@ -583,7 +583,7 @@
           "ovrs_prod_lwpr": "1337.0000"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     },
     "stock_samsung": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원 추정), *_qty=수량(주)",
@@ -1159,7 +1159,7 @@
           "value": "4.90"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     },
     "VIXCLS": {
       "recent": [
@@ -1184,7 +1184,7 @@
           "value": "20.38"
         }
       ],
-      "collected_at_kst": "2026-12-26 01:40"
+      "collected_at_kst": "2026-12-26 03:51"
     }
   },
   "errors": []
