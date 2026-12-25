@@ -1,6 +1,6 @@
 {
-  "collected_at_kst": "2026-12-25 05:42",
-  "query_date": "20261225",
+  "collected_at_kst": "2026-12-26 01:40",
+  "query_date": "20261226",
   "kis": {
     "market_funds": {
       "unit": "억원 (crdt_loan_rmnd=신용융자잔고, uncl_amt=미수금, cust_dpmn_amt=고객예탁금)",
@@ -100,7 +100,7 @@
           "secu_lend_amt": "247807"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "investor_kospi": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -230,7 +230,7 @@
           "etc_corp_ntby_tr_pbmn": "27616"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "investor_kosdaq": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -360,7 +360,7 @@
           "etc_corp_ntby_tr_pbmn": "16680"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "overseas_vix": {
       "code": "N/VIX",
@@ -416,7 +416,7 @@
           "ovrs_prod_lwpr": "14.69"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "overseas_us10y": {
       "code": "I/Y0202",
@@ -471,7 +471,7 @@
           "ovrs_prod_lwpr": "5.0400"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "overseas_usdkrw_kmb": {
       "code": "X/FX@KRW",
@@ -514,20 +514,20 @@
       ],
       "output1": [
         {
-          "ovrs_nmix_prdy_vrss": "-2.9000",
-          "prdy_vrss_sign": "5",
-          "prdy_ctrt": "-0.22",
-          "ovrs_nmix_prdy_clpr": "1337.0000",
+          "ovrs_nmix_prdy_vrss": "2.9000",
+          "prdy_vrss_sign": "2",
+          "prdy_ctrt": "0.22",
+          "ovrs_nmix_prdy_clpr": "1334.1000",
           "acml_vol": "0",
           "hts_kor_isnm": "원/달러(KMB)",
-          "ovrs_nmix_prpr": "1334.1000",
+          "ovrs_nmix_prpr": "1337.0000",
           "stck_shrn_iscd": "FX@KRW",
-          "ovrs_prod_oprc": "1338.3000",
-          "ovrs_prod_hgpr": "1338.3000",
-          "ovrs_prod_lwpr": "1333.0000"
+          "ovrs_prod_oprc": "1337.0000",
+          "ovrs_prod_hgpr": "1337.0000",
+          "ovrs_prod_lwpr": "1337.0000"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "overseas_usdkrw": {
       "code": "X/FX@KRWKFTC",
@@ -570,20 +570,20 @@
       ],
       "output1": [
         {
-          "ovrs_nmix_prdy_vrss": "-2.9000",
-          "prdy_vrss_sign": "5",
-          "prdy_ctrt": "-0.22",
-          "ovrs_nmix_prdy_clpr": "1337.0000",
+          "ovrs_nmix_prdy_vrss": "2.9000",
+          "prdy_vrss_sign": "2",
+          "prdy_ctrt": "0.22",
+          "ovrs_nmix_prdy_clpr": "1334.1000",
           "acml_vol": "0",
           "hts_kor_isnm": "원/달러",
-          "ovrs_nmix_prpr": "1334.1000",
+          "ovrs_nmix_prpr": "1337.0000",
           "stck_shrn_iscd": "FX@KRWKFTC",
-          "ovrs_prod_oprc": "1338.3000",
-          "ovrs_prod_hgpr": "1338.3000",
-          "ovrs_prod_lwpr": "1333.0000"
+          "ovrs_prod_oprc": "1337.0000",
+          "ovrs_prod_hgpr": "1337.0000",
+          "ovrs_prod_lwpr": "1337.0000"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "stock_samsung": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원 추정), *_qty=수량(주)",
@@ -1159,7 +1159,7 @@
           "value": "4.90"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     },
     "VIXCLS": {
       "recent": [
@@ -1184,7 +1184,7 @@
           "value": "20.38"
         }
       ],
-      "collected_at_kst": "2026-12-25 05:42"
+      "collected_at_kst": "2026-12-26 01:40"
     }
   },
   "errors": []
