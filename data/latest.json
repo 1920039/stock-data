@@ -1,5 +1,5 @@
 {
-  "collected_at_kst": "2026-12-31 05:17",
+  "collected_at_kst": "2026-12-31 05:18",
   "query_date": "20261231",
   "kis": {
     "market_funds": {
@@ -100,7 +100,8 @@
           "secu_lend_amt": "249022"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:17"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "investor_kospi": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -230,7 +231,8 @@
           "etc_corp_ntby_tr_pbmn": "-17809"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:17"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "investor_kosdaq": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -360,7 +362,8 @@
           "etc_corp_ntby_tr_pbmn": "-44786"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:18"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "overseas_vix": {
       "code": "N/VIX",
@@ -416,7 +419,8 @@
           "ovrs_prod_lwpr": "15.34"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:18"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "overseas_us10y": {
       "code": "I/Y0202",
@@ -471,7 +475,8 @@
           "ovrs_prod_lwpr": "5.0700"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:18"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw_kmb": {
       "code": "X/FX@KRW",
@@ -527,7 +532,8 @@
           "ovrs_prod_lwpr": "1328.6000"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:18"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw": {
       "code": "X/FX@KRWKFTC",
@@ -583,7 +589,8 @@
           "ovrs_prod_lwpr": "1328.6000"
         }
       ],
-      "collected_at_kst": "2026-12-31 05:18"
+      "collected_at_kst": "2026-12-30 06:51",
+      "carried_over_from_previous_run": true
     },
     "stock_samsung": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원 추정), *_qty=수량(주)",
@@ -1187,5 +1194,7 @@
       "collected_at_kst": "2026-12-31 05:18"
     }
   },
-  "errors": []
+  "errors": [
+    "kis.token: HTTPError: 403 Client Error: Forbidden for url: https://openapi.koreainvestment.com:9443/oauth2/tokenP"
+  ]
 }
