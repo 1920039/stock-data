@@ -1,5 +1,5 @@
 {
-  "collected_at_kst": "2027-01-02 05:04",
+  "collected_at_kst": "2027-01-02 06:43",
   "query_date": "20270102",
   "kis": {
     "market_funds": {
@@ -100,7 +100,8 @@
           "secu_lend_amt": "249328"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:04"
+      "collected_at_kst": "2027-01-02 05:04",
+      "carried_over_from_previous_run": true
     },
     "investor_kospi": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -230,7 +231,8 @@
           "etc_corp_ntby_tr_pbmn": "-17809"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "investor_kosdaq": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원), *_qty=수량(천주). 장중 수집 시 당일 행은 잠정치",
@@ -360,7 +362,8 @@
           "etc_corp_ntby_tr_pbmn": "-44786"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "overseas_vix": {
       "code": "N/VIX",
@@ -416,7 +419,8 @@
           "ovrs_prod_lwpr": "17.36"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "overseas_us10y": {
       "code": "I/Y0202",
@@ -471,7 +475,8 @@
           "ovrs_prod_lwpr": "5.2100"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw_kmb": {
       "code": "X/FX@KRW",
@@ -527,7 +532,8 @@
           "ovrs_prod_lwpr": "1325.7000"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "overseas_usdkrw": {
       "code": "X/FX@KRWKFTC",
@@ -583,7 +589,8 @@
           "ovrs_prod_lwpr": "1325.7000"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 05:05",
+      "carried_over_from_previous_run": true
     },
     "stock_samsung": {
       "unit": "*_tr_pbmn=순매수 거래대금(백만원 추정), *_qty=수량(주)",
@@ -1159,7 +1166,7 @@
           "value": "5.04"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 06:43"
     },
     "VIXCLS": {
       "recent": [
@@ -1184,8 +1191,10 @@
           "value": "15.68"
         }
       ],
-      "collected_at_kst": "2027-01-02 05:05"
+      "collected_at_kst": "2027-01-02 06:43"
     }
   },
-  "errors": []
+  "errors": [
+    "kis.token: ConnectTimeout: HTTPSConnectionPool(host='openapi.koreainvestment.com', port=9443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapi.koreainvestment.com', port=9443) at 0x7fd102825250>, 'Connection to openapi.koreainvestment.com timed out. (connect timeout="
+  ]
 }
